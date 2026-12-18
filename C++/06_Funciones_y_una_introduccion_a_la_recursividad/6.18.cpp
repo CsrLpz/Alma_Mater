@@ -1,9 +1,7 @@
 // Alma Mater.cpp : Defines the entry point for the console application.
 //
 
-#include "stdafx.h"
 #include <iostream>
-#include <conio.h>
 
 using namespace std;
 
@@ -17,8 +15,9 @@ int main()
 	cin >> base;
 	cout << "Exponente: ";
 	cin >> exponente;
-	cout << "Resultado: " << enteroPotencia(base, exponente);
-	_getch();
+	cout << "Resultado: " << enteroPotencia(base, exponente) << endl;
+	
+	return 0;
 }
 
 int enteroPotencia(int a, int b)
